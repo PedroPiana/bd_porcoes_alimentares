@@ -1,0 +1,15 @@
+# Cache local de imagens redimensionadas e dataset YOLO descompactado (regenerados pelos notebooks)
+_trabalho_local/
+
+# Dataset YOLO zipado (461 MB, acima do limite de 100 MB do GitHub; regenerado pela Etapa 5)
+_drive_local/dataset/dataset_yolo.zip
+
+# Pesos intermediários: só best.pt é usado nas Etapas 7 e na demo
+_drive_local/runs/*/weights/last.pt
+
+# Saídas temporárias do Ultralytics ao rodar predições
+runs/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/

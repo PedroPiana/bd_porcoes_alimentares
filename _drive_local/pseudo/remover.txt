@@ -1,0 +1,2 @@
+# Um nome de arquivo por linha (ex.: IMG_20150303_141109298.jpg).
+# Linhas começando com # são ignoradas.
